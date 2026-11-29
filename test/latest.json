@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "channel": "test",
-  "version": "8.0.24",
-  "publishedAt": "2026-11-28T19:51:35.495Z",
-  "artifact": "releases/BuyerLog-8.0.24.zip",
-  "sha256": "4072f31425da9ff359b1921653c377704e4edee39791302fb51525757a42b108",
-  "size": 80512528,
+  "version": "8.0.25",
+  "publishedAt": "2026-11-29T06:58:50.016Z",
+  "artifact": "releases/BuyerLog-8.0.25.zip",
+  "sha256": "1e04f0f25168a1582ccac7821067175b38e8bf01462b15592a9205f2c34f25d1",
+  "size": 77951543,
   "mandatory": false,
-  "releaseNotes": "8.0.24 · Kompakt MB Termin Hesaplayıcı, Licence Royalty / FOB hesaplayıcı ve güncel ana dal değişiklikleri.",
+  "releaseNotes": "",
   "minimumUpdaterVersion": "1.0.0",
   "signature": {
     "alg": "ed25519",
     "keyId": "c4b9c0d6f8a4be0d",
-    "value": "VfYdMIluGUysHywUQnkUhn8b0uscng/UKCqcynywxZzdphVNieVbWWqZpLTd7MGC6Fj4/+w/S2UtIezIaa83Bw=="
+    "value": "Kzwj4sl4Nls6KQRJ0T709K4Ko2DnyyYIoweaMIiigAmuTJSkPx/jXtBt5FzhV3WYxRnJi5ZHqE2Qucujbkr/DQ=="
   }
 }
