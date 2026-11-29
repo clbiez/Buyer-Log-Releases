@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "8.0.25",
-  "publishedAt": "2026-11-29T07:11:04.689Z",
-  "artifact": "releases/BuyerLog-8.0.25.zip",
-  "sha256": "1e04f0f25168a1582ccac7821067175b38e8bf01462b15592a9205f2c34f25d1",
-  "size": 77951543,
+  "version": "8.0.26",
+  "publishedAt": "2026-11-29T17:58:16.863Z",
+  "artifact": "releases/BuyerLog-8.0.26.zip",
+  "sha256": "a99c91d6a5cc6cfacf7ea231870b39d73b78cd419a52a05f9dd071923e91bb13",
+  "size": 78882995,
   "mandatory": false,
-  "releaseNotes": "",
+  "releaseNotes": "TR: Buyer Log 8.0.26 — Fiyat Masası ekip çalışması (sahip rengi, fiyatı giren kişi, Moderatör yetki yönetimi, canlı hücre, kaydedilemeyen fiyatın yeniden denenmesi), Üreticiler ülke/alan, PLM ID tarih zinciri, hızlı filtre, giriş ekranı.\nEN: Buyer Log 8.0.26 — Pricing Desk team work (owner colours, who entered the price, Moderator permission management, live cells, retry of unsaved prices), manufacturer country/area, PLM ID date chain, quick filter, sign-in screen.",
   "minimumUpdaterVersion": "1.0.0",
   "signature": {
     "alg": "ed25519",
     "keyId": "c4b9c0d6f8a4be0d",
-    "value": "Kzwj4sl4Nls6KQRJ0T709K4Ko2DnyyYIoweaMIiigAmuTJSkPx/jXtBt5FzhV3WYxRnJi5ZHqE2Qucujbkr/DQ=="
+    "value": "EK/QegqRjtAsuzFS5kAJ333L2btUn150biBTWLS00kEMWqHd8XbTAQzOpfKGqEjB9+zNTcYyqpZR+rJrHeA8Bg=="
   }
 }
