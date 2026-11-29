@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "8.0.27",
-  "publishedAt": "2026-11-29T22:25:19.090Z",
-  "artifact": "releases/BuyerLog-8.0.27.zip",
-  "sha256": "2d7972dfa8aa5474db122ca7de874475cc582190f12f71e2e3d96952b8da3018",
-  "size": 75897493,
+  "version": "8.0.28",
+  "publishedAt": "2026-11-29T23:40:58.397Z",
+  "artifact": "releases/BuyerLog-8.0.28.zip",
+  "sha256": "3d210966fcebd507cb8f0ac975eed6ce2071db749676c32c1058ea34f82e0148",
+  "size": 75997093,
   "mandatory": false,
-  "releaseNotes": "TR: Buyer Log 8.0.27 — Büyük veride yenileme artık COMPUTE_SOURCE_TOO_LARGE ile düşmüyor (#1292); FOB hesaplayıcısında lisans sözleşmesi arama (#1290); Koleksiyon seçim çubuğundaki × tüm seçimleri temizler (#1291).\nEN: Buyer Log 8.0.27 — Refresh on large data no longer fails with COMPUTE_SOURCE_TOO_LARGE (#1292); license contract search in the FOB calculator (#1290); the × on the Collection selection bar clears all selections (#1291).",
+  "releaseNotes": "TR: Buyer Log 8.0.28 — Fiyat Masası sabit matris başlığı ve sütun filtreleri, Quotation E-Posta Hazırla (#1299); Model Sınıfı (#1296), Sunum Stüdyosu (#1295, #1297), bildirimler (#1298).\nEN: Buyer Log 8.0.28 — Pricing Desk fixed matrix header and column filters, Quotation Prepare E-Mail (#1299); Model Class (#1296), Presentation Studio (#1295, #1297), notifications (#1298).",
   "minimumUpdaterVersion": "1.0.0",
   "signature": {
     "alg": "ed25519",
     "keyId": "c4b9c0d6f8a4be0d",
-    "value": "hH1VlUXFTfg4wZabb4cAVSyhLWuINN20c+QbWAulDoe9El5phGRyZEaMnxUj8rW13AZc4nGdqO9qT6rEpj5kCw=="
+    "value": "w8b+BEg0WaPuPOVOL53tfAy4jx5DHNioiq+jOCs4O36OONtUKY0OkD3Gq5YTQ4/fMenoJ9byxg42Nzvmq0JoBA=="
   }
 }
