@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "8.0.28",
-  "publishedAt": "2026-11-29T23:40:58.397Z",
-  "artifact": "releases/BuyerLog-8.0.28.zip",
-  "sha256": "3d210966fcebd507cb8f0ac975eed6ce2071db749676c32c1058ea34f82e0148",
-  "size": 75997093,
+  "version": "8.0.29",
+  "publishedAt": "2026-11-30T21:35:22.460Z",
+  "artifact": "releases/BuyerLog-8.0.29.zip",
+  "sha256": "e5422bafd0ff496a7a2e9f5ede630d74ddc363510104681c2580552c82711417",
+  "size": 76029238,
   "mandatory": false,
-  "releaseNotes": "TR: Buyer Log 8.0.28 — Fiyat Masası sabit matris başlığı ve sütun filtreleri, Quotation E-Posta Hazırla (#1299); Model Sınıfı (#1296), Sunum Stüdyosu (#1295, #1297), bildirimler (#1298).\nEN: Buyer Log 8.0.28 — Pricing Desk fixed matrix header and column filters, Quotation Prepare E-Mail (#1299); Model Class (#1296), Presentation Studio (#1295, #1297), notifications (#1298).",
+  "releaseNotes": "TR: Buyer Log 8.0.29 — Fiyat Masası: quotation kayıtları ve fiyatları Shared Hub üzerinden sahip bazında paylaşılır; Koleksiyon izni quotation görüntüleme/düzenleme için yeterli; kayıt diğer kullanıcılardan gizlenebilir.\nEN: Buyer Log 8.0.29 — Pricing Desk: quotations and prices are shared per owner through the Shared Hub; Collection access is enough to view/edit quotations; a record can be hidden from other users.",
   "minimumUpdaterVersion": "1.0.0",
   "signature": {
     "alg": "ed25519",
     "keyId": "c4b9c0d6f8a4be0d",
-    "value": "w8b+BEg0WaPuPOVOL53tfAy4jx5DHNioiq+jOCs4O36OONtUKY0OkD3Gq5YTQ4/fMenoJ9byxg42Nzvmq0JoBA=="
+    "value": "FU+jAf56y0CB8Rd6eht22cwnUv30xsLJjbsl5n1ShfnJddeQ1S6UDrYLVnLXA6zi1FrAanyljwUbVKxWI9wwDQ=="
   }
 }
