@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "channel": "test",
-  "version": "8.0.29",
-  "publishedAt": "2026-11-30T21:33:23.101Z",
-  "artifact": "releases/BuyerLog-8.0.29.zip",
-  "sha256": "e5422bafd0ff496a7a2e9f5ede630d74ddc363510104681c2580552c82711417",
-  "size": 76029238,
+  "version": "8.0.31",
+  "publishedAt": "2026-12-01T17:47:13.317Z",
+  "artifact": "releases/BuyerLog-8.0.31.zip",
+  "sha256": "44b4d35fb379859142f49d8091782d054b0e5abfa4323becfc44ff11b10e9939",
+  "size": 76119169,
   "mandatory": false,
-  "releaseNotes": "TR: Buyer Log 8.0.29 — Fiyat Masası: quotation kayıtları ve fiyatları Shared Hub üzerinden sahip bazında paylaşılır; Koleksiyon izni quotation görüntüleme/düzenleme için yeterli; kayıt diğer kullanıcılardan gizlenebilir.\nEN: Buyer Log 8.0.29 — Pricing Desk: quotations and prices are shared per owner through the Shared Hub; Collection access is enough to view/edit quotations; a record can be hidden from other users.",
+  "releaseNotes": "TR: Buyer Log 8.0.31 — Daha az bellek ve kararlı sunucu: işçi bellek sınırları uygulanır, büyük yerel veritabanı kaydı ikinci kopya oluşturmaz, açılışta önce CP ve Koleksiyon hazırlanır; Genel Bakış üç sayfalık yeni düzen. Fiyat Masası ve e-posta taslağı iyileştirmeleri.\nEN: Buyer Log 8.0.31 — Less memory and a stable server: worker memory limits are enforced, large local database saves no longer create a second copy, CP and Collection are prepared first at startup; new three-page Overview layout. Pricing Desk and e-mail draft improvements.",
   "minimumUpdaterVersion": "1.0.0",
   "signature": {
     "alg": "ed25519",
     "keyId": "c4b9c0d6f8a4be0d",
-    "value": "FU+jAf56y0CB8Rd6eht22cwnUv30xsLJjbsl5n1ShfnJddeQ1S6UDrYLVnLXA6zi1FrAanyljwUbVKxWI9wwDQ=="
+    "value": "2Q7WeHUvelCHEMIPOU6IbGrf96j7t6o+AUEAdyCNNeS3hUjM8okh6dDmORtzg2jk6XFAoAPh91Jmigs+bfUuCg=="
   }
 }
