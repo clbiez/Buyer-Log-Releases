@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "8.0.31",
-  "publishedAt": "2026-12-01T18:08:19.653Z",
-  "artifact": "releases/BuyerLog-8.0.31.zip",
-  "sha256": "44b4d35fb379859142f49d8091782d054b0e5abfa4323becfc44ff11b10e9939",
-  "size": 76119169,
+  "version": "8.0.32",
+  "publishedAt": "2026-12-01T20:49:18.891Z",
+  "artifact": "releases/BuyerLog-8.0.32.zip",
+  "sha256": "9f3e9092f4de3912c83bac9499abad65212c6ea05b54af2f221716442555a126",
+  "size": 76119050,
   "mandatory": false,
-  "releaseNotes": "TR: Buyer Log 8.0.31 — Daha az bellek ve kararlı sunucu: işçi bellek sınırları uygulanır, büyük yerel veritabanı kaydı ikinci kopya oluşturmaz, açılışta önce CP ve Koleksiyon hazırlanır; Genel Bakış üç sayfalık yeni düzen. Fiyat Masası ve e-posta taslağı iyileştirmeleri.\nEN: Buyer Log 8.0.31 — Less memory and a stable server: worker memory limits are enforced, large local database saves no longer create a second copy, CP and Collection are prepared first at startup; new three-page Overview layout. Pricing Desk and e-mail draft improvements.",
+  "releaseNotes": "TR: Buyer Log 8.0.32 — Fiyat Masası: sunucu kesintisinde eklenen üretici ve fiyatlar silinmez. EN: Buyer Log 8.0.32 — Pricing Desk: manufacturers and prices added during a server outage are no longer deleted.",
   "minimumUpdaterVersion": "1.0.0",
   "signature": {
     "alg": "ed25519",
     "keyId": "c4b9c0d6f8a4be0d",
-    "value": "2Q7WeHUvelCHEMIPOU6IbGrf96j7t6o+AUEAdyCNNeS3hUjM8okh6dDmORtzg2jk6XFAoAPh91Jmigs+bfUuCg=="
+    "value": "CPey0abGngKSnCovPGArMid1mR68tBRms94bk+Z13PJAHlbyZhyKE60XkzmQPaugKFv8/B+blJt4YDOJJw3dBA=="
   }
 }
