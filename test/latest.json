@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "channel": "test",
-  "version": "8.0.35",
-  "publishedAt": "2026-12-02T10:41:02.214Z",
-  "artifact": "releases/BuyerLog-8.0.35.zip",
-  "sha256": "87f63d7a96fe509838632f900d0c3c4526642071299347c2f7e3edc93851d080",
-  "size": 76142780,
+  "version": "8.0.37",
+  "publishedAt": "2026-12-02T19:28:00.041Z",
+  "artifact": "releases/BuyerLog-8.0.37.zip",
+  "sha256": "57809b181e375d1152bbca7185cb70c3edab2994ea3c18cebe1b06471158104c",
+  "size": 72243277,
   "mandatory": false,
-  "releaseNotes": "8.0.35: yerel DB journal kuyruğu boyutla sınırlı (bellek taşması/Failed to fetch); Koleksiyon geri dönüşüm kutusu",
+  "releaseNotes": "TR: Buyer Log 8.0.37 — Fiyat Masası sadeleşti (Turlar/Geçmiş kaldırıldı); yeni fiyat talebi önceki teklifi getirir, eski kayıt fiyat geçmişi olarak kalır; kutudan geri yüklenen modelin görseli ve detayları Fiyat Masası'nda görünür. Checklist, Test Raporu ve Layout Kontrol kaldırıldı.\nEN: Buyer Log 8.0.37 — Pricing Desk simplified (Rounds/History removed); a new quotation brings the previous offer and the old record stays as price history; models restored from the recycle bin show their image and details in Pricing Desk. Checklist, Test Report and Layout Control removed.",
   "minimumUpdaterVersion": "1.0.0",
   "signature": {
     "alg": "ed25519",
     "keyId": "c4b9c0d6f8a4be0d",
-    "value": "eOP7PYR4MDcGRcxKWtLb0L13ilhForn3dFWArG+VRQYRJxbJhzIg7OTpMR2nF876csNuw3aHpgGLUirGTc1LBA=="
+    "value": "CJsD2d3+zS6UC2TgbrDGHaq5SfIJJLYt3P1thUOjLm5Hwf5V/7+BX/FAizJe03vaGuSOXmvFpEnQviVxm4K4DQ=="
   }
 }
