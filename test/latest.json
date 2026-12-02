@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "channel": "test",
-  "version": "8.0.32",
-  "publishedAt": "2026-12-01T20:47:29.909Z",
-  "artifact": "releases/BuyerLog-8.0.32.zip",
-  "sha256": "9f3e9092f4de3912c83bac9499abad65212c6ea05b54af2f221716442555a126",
-  "size": 76119050,
+  "version": "8.0.33",
+  "publishedAt": "2026-12-02T05:55:48.040Z",
+  "artifact": "releases/BuyerLog-8.0.33.zip",
+  "sha256": "b5eb0d97e4497e2f9b98e3606fdb1afdb36460d19e46035bbb852d8573f1972b",
+  "size": 76126248,
   "mandatory": false,
-  "releaseNotes": "TR: Buyer Log 8.0.32 — Fiyat Masası: sunucu kesintisinde eklenen üretici ve fiyatlar silinmez. EN: Buyer Log 8.0.32 — Pricing Desk: manufacturers and prices added during a server outage are no longer deleted.",
+  "releaseNotes": "TR: Buyer Log 8.0.33 — Yerel veritabanı gereksiz eski değişiklik geçmişini tutmaz (dosya ve bellek büyük ölçüde küçülür, bellek taşması kaynaklı çökmeler ve Failed to fetch hataları giderilir); tarayıcı deposu dolsa da Koleksiyon değişikliği sunucuya kaydedilir.\nEN: Buyer Log 8.0.33 — The local database no longer keeps needless old change history (file and memory shrink sharply, out-of-memory crashes and Failed to fetch errors are fixed); Collection changes are saved to the server even when browser storage is full.",
   "minimumUpdaterVersion": "1.0.0",
   "signature": {
     "alg": "ed25519",
     "keyId": "c4b9c0d6f8a4be0d",
-    "value": "CPey0abGngKSnCovPGArMid1mR68tBRms94bk+Z13PJAHlbyZhyKE60XkzmQPaugKFv8/B+blJt4YDOJJw3dBA=="
+    "value": "e/vVvo84XJ11wc5gDMn7/HQONOJ9vsL//a8dsi7HwJUZmmAoRWqAtHfmWsflm1G0lBNb762d0ZJQSGR5gh5nDw=="
   }
 }
