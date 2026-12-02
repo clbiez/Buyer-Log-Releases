@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "8.0.34",
-  "publishedAt": "2026-12-02T06:41:25.589Z",
-  "artifact": "releases/BuyerLog-8.0.34.zip",
-  "sha256": "be69b89176fccaaea432a411192d1dcda18f82c90cf4d961483eae85e5043e31",
-  "size": 76128946,
+  "version": "8.0.35",
+  "publishedAt": "2026-12-02T11:01:17.045Z",
+  "artifact": "releases/BuyerLog-8.0.35.zip",
+  "sha256": "87f63d7a96fe509838632f900d0c3c4526642071299347c2f7e3edc93851d080",
+  "size": 76142780,
   "mandatory": false,
-  "releaseNotes": "TR: Buyer Log 8.0.34 — Yerel veritabanındaki eski paylaşılmış değişiklik geçmişi açılışta okunur okunmaz bellekten atılır; sunucu temizlik tamamlanmadan bellek yetersizliğinden kapanmaz (Failed to fetch hataları).\nEN: Buyer Log 8.0.34 — Old shared change history in the local database is dropped from memory as soon as it is read at startup; the server no longer runs out of memory before the cleanup completes (Failed to fetch errors).",
+  "releaseNotes": "8.0.35: yerel DB journal kuyruğu boyutla sınırlı (bellek taşması/Failed to fetch); Koleksiyon geri dönüşüm kutusu",
   "minimumUpdaterVersion": "1.0.0",
   "signature": {
     "alg": "ed25519",
     "keyId": "c4b9c0d6f8a4be0d",
-    "value": "mcT9me5M0+z6oGR58DkpllKcPRa+w29zu+b9cDS1V8rAKCdXFc+BDxLtdfEbduI6cu1vDPlWUpU6oAohDSf6CQ=="
+    "value": "eOP7PYR4MDcGRcxKWtLb0L13ilhForn3dFWArG+VRQYRJxbJhzIg7OTpMR2nF876csNuw3aHpgGLUirGTc1LBA=="
   }
 }
