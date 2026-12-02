@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "8.0.33",
-  "publishedAt": "2026-12-02T05:57:16.284Z",
-  "artifact": "releases/BuyerLog-8.0.33.zip",
-  "sha256": "b5eb0d97e4497e2f9b98e3606fdb1afdb36460d19e46035bbb852d8573f1972b",
-  "size": 76126248,
+  "version": "8.0.34",
+  "publishedAt": "2026-12-02T06:41:25.589Z",
+  "artifact": "releases/BuyerLog-8.0.34.zip",
+  "sha256": "be69b89176fccaaea432a411192d1dcda18f82c90cf4d961483eae85e5043e31",
+  "size": 76128946,
   "mandatory": false,
-  "releaseNotes": "TR: Buyer Log 8.0.33 — Yerel veritabanı gereksiz eski değişiklik geçmişini tutmaz (dosya ve bellek büyük ölçüde küçülür, bellek taşması kaynaklı çökmeler ve Failed to fetch hataları giderilir); tarayıcı deposu dolsa da Koleksiyon değişikliği sunucuya kaydedilir.\nEN: Buyer Log 8.0.33 — The local database no longer keeps needless old change history (file and memory shrink sharply, out-of-memory crashes and Failed to fetch errors are fixed); Collection changes are saved to the server even when browser storage is full.",
+  "releaseNotes": "TR: Buyer Log 8.0.34 — Yerel veritabanındaki eski paylaşılmış değişiklik geçmişi açılışta okunur okunmaz bellekten atılır; sunucu temizlik tamamlanmadan bellek yetersizliğinden kapanmaz (Failed to fetch hataları).\nEN: Buyer Log 8.0.34 — Old shared change history in the local database is dropped from memory as soon as it is read at startup; the server no longer runs out of memory before the cleanup completes (Failed to fetch errors).",
   "minimumUpdaterVersion": "1.0.0",
   "signature": {
     "alg": "ed25519",
     "keyId": "c4b9c0d6f8a4be0d",
-    "value": "e/vVvo84XJ11wc5gDMn7/HQONOJ9vsL//a8dsi7HwJUZmmAoRWqAtHfmWsflm1G0lBNb762d0ZJQSGR5gh5nDw=="
+    "value": "mcT9me5M0+z6oGR58DkpllKcPRa+w29zu+b9cDS1V8rAKCdXFc+BDxLtdfEbduI6cu1vDPlWUpU6oAohDSf6CQ=="
   }
 }
