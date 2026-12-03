@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "kind": "buyerlog-main-status",
-  "source_commit": "0284985498cd47001ad6f7bd44ba8a5c64b2c0eb",
+  "source_commit": "d83a1ea005de83c319669c6a913a29a4764011d4",
   "source_version": "8.0.37",
-  "published_at_utc": "2026-12-03T06:50:28.072080+00:00",
+  "published_at_utc": "2026-12-03T06:57:10.245446+00:00",
   "note": "UNSIGNED STATUS METADATA ONLY. Not a release or installation authorization."
 }
