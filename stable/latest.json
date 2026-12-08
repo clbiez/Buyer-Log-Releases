@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "8.0.38",
-  "publishedAt": "2026-12-07T04:23:04.305Z",
-  "artifact": "releases/BuyerLog-8.0.38.zip",
-  "sha256": "8018ac8f56da65478b51186a9d3c1c2c89d2beca02e5abaa5dbb56605770bcbd",
-  "size": 72756131,
+  "version": "8.0.39",
+  "publishedAt": "2026-12-08T05:26:02.267Z",
+  "artifact": "releases/BuyerLog-8.0.39.zip",
+  "sha256": "7eac746c26e4bb8de24dbe7947a4062cddc4b0e338f86ad2f7b2520e569f1feb",
+  "size": 72769409,
   "mandatory": false,
-  "releaseNotes": "",
+  "releaseNotes": "TR: Buyer Log 8.0.39 — Açık teklif görünürlüğü düzeltmesi, Fiyat Masası kayıt adı/renk ve isteğe bağlı kayıt, Koleksiyonda silinen modelin Fiyat Masası'ndan da kalkması, filtre araması İ düzeltmesi.\nEN: Buyer Log 8.0.39 — Open quotation visibility fix, Pricing Desk record name/colour and optional record, models deleted in Collection leave the Pricing Desk, filter search İ fix.",
   "minimumUpdaterVersion": "1.0.0",
   "signature": {
     "alg": "ed25519",
     "keyId": "c4b9c0d6f8a4be0d",
-    "value": "A4od/N+Ek7wWbwHwXwM54N6BokNCYrEj2RIQF1TqFp/bsZ/OVSe7oGPSmlFcrgRL0FOPjO5Ii8JbQxfgRymYBw=="
+    "value": "Ya60FyYyULgOfuQMkLkD9p9lQoD4UNCH/VRrwevDuHo1dd305meNyn625Z2ITP7D5irVVlo7efa1pIWqceT+DA=="
   }
 }
