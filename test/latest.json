@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "channel": "test",
-  "version": "8.0.39",
-  "publishedAt": "2026-12-08T05:24:34.367Z",
-  "artifact": "releases/BuyerLog-8.0.39.zip",
-  "sha256": "7eac746c26e4bb8de24dbe7947a4062cddc4b0e338f86ad2f7b2520e569f1feb",
-  "size": 72769409,
+  "version": "8.0.40",
+  "publishedAt": "2026-12-08T19:16:45.308Z",
+  "artifact": "releases/BuyerLog-8.0.40.zip",
+  "sha256": "1b8a8a89a7b19d2f802893a680990dcdf21e10e7533794b7036d743de42df127",
+  "size": 72942483,
   "mandatory": false,
-  "releaseNotes": "TR: Buyer Log 8.0.39 — Açık teklif görünürlüğü düzeltmesi, Fiyat Masası kayıt adı/renk ve isteğe bağlı kayıt, Koleksiyonda silinen modelin Fiyat Masası'ndan da kalkması, filtre araması İ düzeltmesi.\nEN: Buyer Log 8.0.39 — Open quotation visibility fix, Pricing Desk record name/colour and optional record, models deleted in Collection leave the Pricing Desk, filter search İ fix.",
+  "releaseNotes": "TR: Buyer Log 8.0.40 — Yükleme onayı/manuel statü/IAS kaydı yok istisnası, eksik adet ve sipariş notlarının ekip paylaşımı, alt detay rapor düzenleri, LFL kıyas alanı seçimi, Kaynak modu panelinin kaldırılması (kumaş anahtarı yenileme ayarlarında), FOB sonrası gerçekleşen sütunlar.\nEN: Buyer Log 8.0.40 — Loading approval/manual status/no-IAS exception, team sharing of shortage marks and order notes, sub-detail report layouts, LFL comparison field, Source mode panel removed (fabric toggle in refresh settings), post-FOB actual columns.",
   "minimumUpdaterVersion": "1.0.0",
   "signature": {
     "alg": "ed25519",
     "keyId": "c4b9c0d6f8a4be0d",
-    "value": "Ya60FyYyULgOfuQMkLkD9p9lQoD4UNCH/VRrwevDuHo1dd305meNyn625Z2ITP7D5irVVlo7efa1pIWqceT+DA=="
+    "value": "6uAdaQfStJk7LlJMM7ygly3n77hCJq7AFLIBPc8pz8UFuii9KGCJhmF8SmsUjPPWzdpYyUO7uViUlO2juvd8CQ=="
   }
 }
