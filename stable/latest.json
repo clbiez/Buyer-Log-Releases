@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "8.0.42",
-  "publishedAt": "2026-12-09T22:12:59.056Z",
-  "artifact": "releases/BuyerLog-8.0.42.zip",
-  "sha256": "0b03c5cb4f85617e6b48a065ac56a481ead29d0ec327bc96fc1f4d154ae436ea",
-  "size": 73055651,
+  "version": "8.0.43",
+  "publishedAt": "2026-12-13T18:15:52.765Z",
+  "artifact": "releases/BuyerLog-8.0.43.zip",
+  "sha256": "6349cb89a4aaf545528d8b0b990b49f4e203e12a80888c82846d117684779441",
+  "size": 73190215,
   "mandatory": false,
   "releaseNotes": "",
   "minimumUpdaterVersion": "1.0.0",
   "signature": {
     "alg": "ed25519",
     "keyId": "c4b9c0d6f8a4be0d",
-    "value": "oUyUHtZUVIi1PcipLuPLQvy/BKfbhMAJG6m/JZZin28NHeswB3jU3cf+fnsnA595cW3GK98vi/q/FlHCP3FGDw=="
+    "value": "wgvu86flW1IdXxnRsxTe4lau9wR6iouyIzkgslVj+E2TEiDDtQUQg7CBjH/PyXfDbSb0zeAtYfr70GfZ8EOYBw=="
   }
 }
