@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "channel": "test",
-  "version": "8.0.44",
-  "publishedAt": "2026-12-15T11:10:52.772Z",
-  "artifact": "releases/BuyerLog-8.0.44.zip",
-  "sha256": "7a91da67027a10736c368c5f059ee67e18ce067b84a6e8cd79122f1575b041d2",
-  "size": 73348113,
+  "version": "8.0.45",
+  "publishedAt": "2026-12-16T08:40:38.901Z",
+  "artifact": "releases/BuyerLog-8.0.45.zip",
+  "sha256": "ac7546186671f7d3cab25e58df68d1e1ca2f5a422062e8eb04d7b3e3356303a6",
+  "size": 73750686,
   "mandatory": false,
-  "releaseNotes": "TR: Buyer Log 8.0.44 — CP/Siparişler Ex-Factory için üretim ülkesi tatil ve kapanış uyarısı; CP Araçlar › Takvim Çakışmaları, üretici bazlı kapanışlar ve tatil sonrası dönüş riski; LFL Excel kopyası tam hassasiyetli ve başlıklı; Yol Süreleri hafta ayarı; eksik adet işareti hemen görünür. EN: Buyer Log 8.0.44 — production-country holiday and closure warnings for CP/Orders Ex-Factory; CP Tools › Calendar Conflicts, manufacturer closures and post-holiday restart risk; LFL Excel copy with full precision and headers; Transit Times week setting; shortage mark shows immediately.",
+  "releaseNotes": "TR: Buyer Log 8.0.45 — CP'de kişisel sipariş checklist'leri (LCW AI ile doğal dille kurulum, tek Checklist sütununda etiketler) ve 8.0.44 sonrası birleşen değişiklikler.\nEN: Buyer Log 8.0.45 — personal order checklists in CP (set up in plain language with LCW AI, tags in one Checklist column) and changes merged since 8.0.44.",
   "minimumUpdaterVersion": "1.0.0",
   "signature": {
     "alg": "ed25519",
     "keyId": "c4b9c0d6f8a4be0d",
-    "value": "o7Do3cmURSLBUC111Zb4tywjlF0n/KWCbCw+2m9hlqAliOzhzZk2IWuVwa6b4VD3VwcXs/Mp8+N+nxAU7//8Dg=="
+    "value": "UUoiKGV91I6lyoUNqKIiCqB2qFnwnX+TUdEupcH6d8Z3DX+xPDU88hR5CXtADJLFdXxrH0Wi71TlZHrkF2iFBg=="
   }
 }
