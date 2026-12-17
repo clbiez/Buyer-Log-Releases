@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "channel": "test",
-  "version": "8.0.45",
-  "publishedAt": "2026-12-16T08:40:38.901Z",
-  "artifact": "releases/BuyerLog-8.0.45.zip",
-  "sha256": "ac7546186671f7d3cab25e58df68d1e1ca2f5a422062e8eb04d7b3e3356303a6",
-  "size": 73750686,
+  "version": "8.0.46",
+  "publishedAt": "2026-12-17T22:43:27.932Z",
+  "artifact": "releases/BuyerLog-8.0.46.zip",
+  "sha256": "9383a94edfa70a7a1b162025dbd8554ac284e47aec9cd442808f383dd0368ad8",
+  "size": 74343136,
   "mandatory": false,
-  "releaseNotes": "TR: Buyer Log 8.0.45 — CP'de kişisel sipariş checklist'leri (LCW AI ile doğal dille kurulum, tek Checklist sütununda etiketler) ve 8.0.44 sonrası birleşen değişiklikler.\nEN: Buyer Log 8.0.45 — personal order checklists in CP (set up in plain language with LCW AI, tags in one Checklist column) and changes merged since 8.0.44.",
+  "releaseNotes": "TR: Buyer Log 8.0.46 — PLM entegrasyonu: PLM Kartı (renk örnekleri, kumaşlar, ürün kartı hazırlığı, BOM kontrolü), PLM koduyla ekleme, arka planda PLM lisansı, PLM Ölçü Tablosu, Sarfiyat Hesaplama (takım kodu, blok kalıp yedeği), Sezon Hunisi, Toplu Alım Fırsatları ve yeniden yazılan BOM Kontrol. PLM'ye yalnız okuma.\nEN: Buyer Log 8.0.46 — PLM integration: PLM card (colour swatches, fabrics, product card readiness, BOM check), add by PLM code, background PLM licence, PLM Measurement Table, Fabric Consumption (set codes, block pattern fallback), Season Funnel, Bulk Buying Opportunities and the rebuilt BOM Control. Read-only access to PLM.",
   "minimumUpdaterVersion": "1.0.0",
   "signature": {
     "alg": "ed25519",
     "keyId": "c4b9c0d6f8a4be0d",
-    "value": "UUoiKGV91I6lyoUNqKIiCqB2qFnwnX+TUdEupcH6d8Z3DX+xPDU88hR5CXtADJLFdXxrH0Wi71TlZHrkF2iFBg=="
+    "value": "7mvdMYdh7SwTMiiG2c3fKSqdMNZlIC8/vDbz60ddmK2O3MHHXCzCl9XLs/C2wkWARbXAdvCjoB5sYq9Zod2gDA=="
   }
 }
