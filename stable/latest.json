@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "8.0.44",
-  "publishedAt": "2026-12-15T11:12:23.029Z",
-  "artifact": "releases/BuyerLog-8.0.44.zip",
-  "sha256": "7a91da67027a10736c368c5f059ee67e18ce067b84a6e8cd79122f1575b041d2",
-  "size": 73348113,
+  "version": "8.0.47",
+  "publishedAt": "2026-12-18T20:55:48.500Z",
+  "artifact": "releases/BuyerLog-8.0.47.zip",
+  "sha256": "9c2f71f987b5f37d4ab8524e6185ef8a61192f45b20687ff2bbbb65e815a3a8f",
+  "size": 74578613,
   "mandatory": false,
-  "releaseNotes": "TR: Buyer Log 8.0.44 — CP/Siparişler Ex-Factory için üretim ülkesi tatil ve kapanış uyarısı; CP Araçlar › Takvim Çakışmaları, üretici bazlı kapanışlar ve tatil sonrası dönüş riski; LFL Excel kopyası tam hassasiyetli ve başlıklı; Yol Süreleri hafta ayarı; eksik adet işareti hemen görünür. EN: Buyer Log 8.0.44 — production-country holiday and closure warnings for CP/Orders Ex-Factory; CP Tools › Calendar Conflicts, manufacturer closures and post-holiday restart risk; LFL Excel copy with full precision and headers; Transit Times week setting; shortage mark shows immediately.",
+  "releaseNotes": "",
   "minimumUpdaterVersion": "1.0.0",
   "signature": {
     "alg": "ed25519",
     "keyId": "c4b9c0d6f8a4be0d",
-    "value": "o7Do3cmURSLBUC111Zb4tywjlF0n/KWCbCw+2m9hlqAliOzhzZk2IWuVwa6b4VD3VwcXs/Mp8+N+nxAU7//8Dg=="
+    "value": "a9tsHZidy+jrDSJzaEE8WC76LiF4TGIOnEX6g70r59/psE+hFmTiOivdwRTw/D54L9vQkAp7KzuaOjPzGWqwBw=="
   }
 }
