@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "8.0.48",
-  "publishedAt": "2026-12-18T22:01:45.527Z",
-  "artifact": "releases/BuyerLog-8.0.48.zip",
-  "sha256": "600e88e34bbb0947e1ad48c9e8c95eaa41223820ce3d2235ded5f030aedfea9f",
-  "size": 74500613,
+  "version": "8.0.49",
+  "publishedAt": "2026-12-19T09:01:49.799Z",
+  "artifact": "releases/BuyerLog-8.0.49.zip",
+  "sha256": "7210a02845eba66a1e6ae4de0691f5500bedfe4bc563abe16a064ee1944f8e89",
+  "size": 74548888,
   "mandatory": false,
-  "releaseNotes": "",
+  "releaseNotes": "TR: Buyer Log 8.0.49 — CP Yol görünümü: tablo statüsü, seçilebilir sipariş özeti, sütun filtre/sıralama, sabit üst çubuk, T&A'da PLM numune seçimi ve kişisel checklist taşları; CP/Siparişler 'Gemi nerede?' bağlantısı.\nEN: Buyer Log 8.0.49 — CP Road view: table status, selectable order summary, column filters/sorting, sticky top bar, PLM sample option in T&A and personal checklist milestones; CP/Orders 'Where is the vessel?' link.",
   "minimumUpdaterVersion": "1.0.0",
   "signature": {
     "alg": "ed25519",
     "keyId": "c4b9c0d6f8a4be0d",
-    "value": "uyc9CJvC9Xrhm+83HbvxD1LV/G1RlREhNhq9DtlUK9SB1pef8SZ2bEOA/lJkuvcJXAybtXLWVSfXkd/p0cWlDQ=="
+    "value": "ZmFBXNUoJ+BwlKoi9yRrqgz1ciHEg/wuIOPtSpSSJ2MKF1+RqbENv7AMNvmtdp3gY+k+jP0EvHgvgvFXoohNAQ=="
   }
 }
