@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "8.0.49",
-  "publishedAt": "2026-12-19T09:01:49.799Z",
-  "artifact": "releases/BuyerLog-8.0.49.zip",
-  "sha256": "7210a02845eba66a1e6ae4de0691f5500bedfe4bc563abe16a064ee1944f8e89",
-  "size": 74548888,
+  "version": "8.0.50",
+  "publishedAt": "2026-12-19T21:34:05.870Z",
+  "artifact": "releases/BuyerLog-8.0.50.zip",
+  "sha256": "fcf1d892db2d511a0062e5a59d3cae6839774db3fc7b4ffa1b64491a95c6852e",
+  "size": 74567876,
   "mandatory": false,
-  "releaseNotes": "TR: Buyer Log 8.0.49 — CP Yol görünümü: tablo statüsü, seçilebilir sipariş özeti, sütun filtre/sıralama, sabit üst çubuk, T&A'da PLM numune seçimi ve kişisel checklist taşları; CP/Siparişler 'Gemi nerede?' bağlantısı.\nEN: Buyer Log 8.0.49 — CP Road view: table status, selectable order summary, column filters/sorting, sticky top bar, PLM sample option in T&A and personal checklist milestones; CP/Orders 'Where is the vessel?' link.",
+  "releaseNotes": "TR: CP Yol görünümü: kayıp zaman aralıkları kırmızı boyanır; Ex-F. / Yükleme onayı, MB ve Retail kendi renginde; üretimdeki siparişte Ex-F. statüye göre gerçekleşmemiş görünür; orijinal tarih \"Original Ex-Factory\", In-Store \"MB\".\nEN: CP Road view: lost-time ranges are painted red; Ex-F. / Loading approval, MB and Retail have their own colours; Ex-F. of an order in production follows its status; the original date reads \"Original Ex-Factory\" and In-Store reads \"MB\".",
   "minimumUpdaterVersion": "1.0.0",
   "signature": {
     "alg": "ed25519",
     "keyId": "c4b9c0d6f8a4be0d",
-    "value": "ZmFBXNUoJ+BwlKoi9yRrqgz1ciHEg/wuIOPtSpSSJ2MKF1+RqbENv7AMNvmtdp3gY+k+jP0EvHgvgvFXoohNAQ=="
+    "value": "UJJSM94IZU4kDWK8yrZAjcaGbnGntJRoV4V+9VMaDtk8zkV0oXRTkSgFe0FMctkYkqbxC9ttFcpFxMwFWuN1AQ=="
   }
 }
