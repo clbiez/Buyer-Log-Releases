@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "channel": "test",
-  "version": "8.0.52",
-  "publishedAt": "2026-12-22T05:33:48.672Z",
-  "artifact": "releases/BuyerLog-8.0.52.zip",
-  "sha256": "0590f81dc18bda18b4ec969f4cd1d875d6dc98047386f941595c736549737a1a",
-  "size": 74618305,
+  "version": "8.0.53",
+  "publishedAt": "2026-12-22T07:52:06.248Z",
+  "artifact": "releases/BuyerLog-8.0.53.zip",
+  "sha256": "94bb4f0a06aff0bf23e63f200e746cff3c86f08e27d978c74d45fdc0880b3264",
+  "size": 74620180,
   "mandatory": false,
-  "releaseNotes": "TR: Yol görünümünde süreçlere Başlangıç, Bitiş ve Hedef girin. PPS gibi onayların süreleri ayrı çizgilerde görünür. Ana yol bugüne kadar otomatik dolar. LFL maliyet kıyaslamaları Siparişler verisini kullanır.\n\nEN: In Road view, set Start, End and Target for each process. Approvals such as PPS have independent timelines. The main road fills automatically up to today. LFL cost comparisons use Orders data.",
+  "releaseNotes": "TR: LFL özeti ve dönem zinciri varsayılan olarak tüm adetleri kullanır. Yalnızca bir dönemde bulunan kalemler de ortalamaya girer. Ortak kalemler için Ağırlıklı ort. veya Fisher LFL seçebilirsiniz.\n\nEN: The LFL summary and period chain now use all units by default, including items found in only one period. Select Weighted avg. or Fisher LFL to compare shared items.",
   "minimumUpdaterVersion": "1.0.0",
   "signature": {
     "alg": "ed25519",
     "keyId": "c4b9c0d6f8a4be0d",
-    "value": "8uvtQLCmu2vEQfZ84xRClX+dSpdYDNsUWUSGaL8+GMRCA1Y2+6uieZQKlCRK3sE1qKdpzBE0l1d1UihK1J3hBw=="
+    "value": "MG2y2+D+9SPXm+jDcWNQmBT7nhsx912fbOhXeMs/nMBXKY6sX1GUFShxp8Ei87zudtliFNfPu52uZBzQZWgmBQ=="
   }
 }
