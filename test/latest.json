@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "channel": "test",
-  "version": "8.0.51",
-  "publishedAt": "2026-12-21T16:56:05.449Z",
-  "artifact": "releases/BuyerLog-8.0.51.zip",
-  "sha256": "639a274914d1a992a5cacd0724ad6bbb86b4b612729d026587d5df60559e01e7",
-  "size": 74607419,
+  "version": "8.0.52",
+  "publishedAt": "2026-12-22T05:33:48.672Z",
+  "artifact": "releases/BuyerLog-8.0.52.zip",
+  "sha256": "0590f81dc18bda18b4ec969f4cd1d875d6dc98047386f941595c736549737a1a",
+  "size": 74618305,
   "mandatory": false,
-  "releaseNotes": "TR: Pricing Desk’te OPS düğmesiyle açılan küçük pencerede fiyatı girip Enter ile kaydedebilirsiniz. Arka planda yenileme sırasında opsiyon kaybı ve ana fiyatın geri dönmesi düzeltildi. Siparişler’e Yol görünümü eklendi. CP ve Siparişler’de tatil, tarih ve iş günü gösterimi iyileştirildi.\nEN: In Pricing Desk, click OPT to open a compact dialog, enter a price and press Enter to save. Background refreshes no longer lose options or revert the selected main price. Orders now includes Road view. CP and Orders show holidays, dates and working days more clearly.",
+  "releaseNotes": "TR: Yol görünümünde süreçlere Başlangıç, Bitiş ve Hedef girin. PPS gibi onayların süreleri ayrı çizgilerde görünür. Ana yol bugüne kadar otomatik dolar. LFL maliyet kıyaslamaları Siparişler verisini kullanır.\n\nEN: In Road view, set Start, End and Target for each process. Approvals such as PPS have independent timelines. The main road fills automatically up to today. LFL cost comparisons use Orders data.",
   "minimumUpdaterVersion": "1.0.0",
   "signature": {
     "alg": "ed25519",
     "keyId": "c4b9c0d6f8a4be0d",
-    "value": "9mjDZCL58GZy9a/CZ+8Ypf4SXwkGgtO8YpY5CQQ5/283QyBsMQhdrUwiIfb24oL5wdCMrnJBYZ6b2B7YLRADAw=="
+    "value": "8uvtQLCmu2vEQfZ84xRClX+dSpdYDNsUWUSGaL8+GMRCA1Y2+6uieZQKlCRK3sE1qKdpzBE0l1d1UihK1J3hBw=="
   }
 }
