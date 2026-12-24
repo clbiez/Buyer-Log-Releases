@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "channel": "test",
-  "version": "8.0.53",
-  "publishedAt": "2026-12-22T07:52:06.248Z",
-  "artifact": "releases/BuyerLog-8.0.53.zip",
-  "sha256": "94bb4f0a06aff0bf23e63f200e746cff3c86f08e27d978c74d45fdc0880b3264",
-  "size": 74620180,
+  "version": "8.0.54",
+  "publishedAt": "2026-12-24T14:17:24.627Z",
+  "artifact": "releases/BuyerLog-8.0.54.zip",
+  "sha256": "fd081ae01e404a23a649e30dd71a9c9dc7f6cd115e3e60a771ebb44e0d61944a",
+  "size": 74639653,
   "mandatory": false,
-  "releaseNotes": "TR: LFL özeti ve dönem zinciri varsayılan olarak tüm adetleri kullanır. Yalnızca bir dönemde bulunan kalemler de ortalamaya girer. Ortak kalemler için Ağırlıklı ort. veya Fisher LFL seçebilirsiniz.\n\nEN: The LFL summary and period chain now use all units by default, including items found in only one period. Select Weighted avg. or Fisher LFL to compare shared items.",
+  "releaseNotes": "TR: CP, varış limanlarını adetleriyle özetler. Kısmi Görünüm her parsiyelin kendi limanını gösterir. Lojistik detayları, Yol filtreleri ve sabitlenen siparişler, Retail ve MB tarihleri, LFL özeti ve Fiyat Masası güncellendi.\nEN: CP totals quantities by arrival port. Partial View shows each shipment’s own port. Includes logistics details, Road view filters and pinned orders, separate Retail and MB dates, LFL and Pricing Desk updates.",
   "minimumUpdaterVersion": "1.0.0",
   "signature": {
     "alg": "ed25519",
     "keyId": "c4b9c0d6f8a4be0d",
-    "value": "MG2y2+D+9SPXm+jDcWNQmBT7nhsx912fbOhXeMs/nMBXKY6sX1GUFShxp8Ei87zudtliFNfPu52uZBzQZWgmBQ=="
+    "value": "nT3CTI4dI9icoCDjo0MjSi/V47U7/VitPJmVG7xZ/sllcZ0W/HSWRSCS4IGrUmD5QrW8QXNng10TgoNSvTvuCQ=="
   }
 }
