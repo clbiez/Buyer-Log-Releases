@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "publishedAt": "2026-12-24T14:19:42.557Z",
+  "channels": {
+    "test": {
+      "version": "8.0.54",
+      "sha256": "fd081ae01e404a23a649e30dd71a9c9dc7f6cd115e3e60a771ebb44e0d61944a",
+      "size": 74639653,
+      "file": "BuyerLog-8.0.54.zip",
+      "mirrored": true
+    },
+    "stable": {
+      "version": "8.0.54",
+      "sha256": "fd081ae01e404a23a649e30dd71a9c9dc7f6cd115e3e60a771ebb44e0d61944a",
+      "size": 74639653,
+      "file": "BuyerLog-8.0.54.zip",
+      "mirrored": true
+    }
+  }
+}
