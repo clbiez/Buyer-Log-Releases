@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "8.0.52",
-  "publishedAt": "2026-12-22T05:35:08.332Z",
-  "artifact": "releases/BuyerLog-8.0.52.zip",
-  "sha256": "0590f81dc18bda18b4ec969f4cd1d875d6dc98047386f941595c736549737a1a",
-  "size": 74618305,
+  "version": "8.0.54",
+  "publishedAt": "2026-12-24T14:19:11.797Z",
+  "artifact": "releases/BuyerLog-8.0.54.zip",
+  "sha256": "fd081ae01e404a23a649e30dd71a9c9dc7f6cd115e3e60a771ebb44e0d61944a",
+  "size": 74639653,
   "mandatory": false,
-  "releaseNotes": "TR: Yol görünümünde süreçlere Başlangıç, Bitiş ve Hedef girin. PPS gibi onayların süreleri ayrı çizgilerde görünür. Ana yol bugüne kadar otomatik dolar. LFL maliyet kıyaslamaları Siparişler verisini kullanır.\n\nEN: In Road view, set Start, End and Target for each process. Approvals such as PPS have independent timelines. The main road fills automatically up to today. LFL cost comparisons use Orders data.",
+  "releaseNotes": "TR: CP, varış limanlarını adetleriyle özetler. Kısmi Görünüm her parsiyelin kendi limanını gösterir. Lojistik detayları, Yol filtreleri ve sabitlenen siparişler, Retail ve MB tarihleri, LFL özeti ve Fiyat Masası güncellendi.\nEN: CP totals quantities by arrival port. Partial View shows each shipment’s own port. Includes logistics details, Road view filters and pinned orders, separate Retail and MB dates, LFL and Pricing Desk updates.",
   "minimumUpdaterVersion": "1.0.0",
   "signature": {
     "alg": "ed25519",
     "keyId": "c4b9c0d6f8a4be0d",
-    "value": "8uvtQLCmu2vEQfZ84xRClX+dSpdYDNsUWUSGaL8+GMRCA1Y2+6uieZQKlCRK3sE1qKdpzBE0l1d1UihK1J3hBw=="
+    "value": "nT3CTI4dI9icoCDjo0MjSi/V47U7/VitPJmVG7xZ/sllcZ0W/HSWRSCS4IGrUmD5QrW8QXNng10TgoNSvTvuCQ=="
   }
 }
