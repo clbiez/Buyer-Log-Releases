@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "channel": "test",
-  "version": "8.0.54",
-  "publishedAt": "2026-12-24T14:17:24.627Z",
-  "artifact": "releases/BuyerLog-8.0.54.zip",
-  "sha256": "fd081ae01e404a23a649e30dd71a9c9dc7f6cd115e3e60a771ebb44e0d61944a",
-  "size": 74639653,
+  "version": "8.0.55",
+  "publishedAt": "2026-12-29T17:50:05.055Z",
+  "artifact": "releases/BuyerLog-8.0.55.zip",
+  "sha256": "79e58630cf9344b8aafaa0d22917b0371ed54b1c77d5b1d0a364121dadf13840",
+  "size": 74667674,
   "mandatory": false,
-  "releaseNotes": "TR: CP, varış limanlarını adetleriyle özetler. Kısmi Görünüm her parsiyelin kendi limanını gösterir. Lojistik detayları, Yol filtreleri ve sabitlenen siparişler, Retail ve MB tarihleri, LFL özeti ve Fiyat Masası güncellendi.\nEN: CP totals quantities by arrival port. Partial View shows each shipment’s own port. Includes logistics details, Road view filters and pinned orders, separate Retail and MB dates, LFL and Pricing Desk updates.",
+  "releaseNotes": "TR: Yol görünümünde süreçler başlangıç tarihine göre sıralanır ve aynı durum etiketlerini kullanır. Tarih sütunları için LCW veya global takvimi seçebilirsiniz. Bu sürüm ayrıca sevkiyat tarihleri, kişisel notlar, ortak kumaşlar ve Capacity Request Excel çıktısındaki tedarikçi adlarıyla ilgili düzeltmeler içerir.\nEN: Road view orders processes by start date and uses consistent status labels. You can choose the LCW or global calendar for date columns. This release also fixes shipment dates, personal notes, shared fabrics and supplier names in Capacity Request exports.",
   "minimumUpdaterVersion": "1.0.0",
   "signature": {
     "alg": "ed25519",
     "keyId": "c4b9c0d6f8a4be0d",
-    "value": "nT3CTI4dI9icoCDjo0MjSi/V47U7/VitPJmVG7xZ/sllcZ0W/HSWRSCS4IGrUmD5QrW8QXNng10TgoNSvTvuCQ=="
+    "value": "ixcprW6mDdxTuXarkGXjAvmxmsxfCyFUhMe9H3dmH50MwkbT6zOfd92rWQEX2exQajL++uuTV7rY79EfKd3TCg=="
   }
 }
