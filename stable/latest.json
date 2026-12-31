@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "8.0.55",
-  "publishedAt": "2026-12-29T17:52:09.628Z",
-  "artifact": "releases/BuyerLog-8.0.55.zip",
-  "sha256": "79e58630cf9344b8aafaa0d22917b0371ed54b1c77d5b1d0a364121dadf13840",
-  "size": 74667674,
+  "version": "8.0.56",
+  "publishedAt": "2026-12-31T00:45:39.900Z",
+  "artifact": "releases/BuyerLog-8.0.56.zip",
+  "sha256": "cd5af340f780861a013e37e2b21495eb12baf05b144abdd6bbb1a77b18c99f2a",
+  "size": 74677502,
   "mandatory": false,
-  "releaseNotes": "TR: Yol görünümünde süreçler başlangıç tarihine göre sıralanır ve aynı durum etiketlerini kullanır. Tarih sütunları için LCW veya global takvimi seçebilirsiniz. Bu sürüm ayrıca sevkiyat tarihleri, kişisel notlar, ortak kumaşlar ve Capacity Request Excel çıktısındaki tedarikçi adlarıyla ilgili düzeltmeler içerir.\nEN: Road view orders processes by start date and uses consistent status labels. You can choose the LCW or global calendar for date columns. This release also fixes shipment dates, personal notes, shared fabrics and supplier names in Capacity Request exports.",
+  "releaseNotes": "TR: Aynı süreç için yeni bir adım ekleyebilir, ret durumunu işaretleyebilir ve kendi etiketlerinizi başka siparişlerde kullanabilirsiniz. Tüm tarih seçicilerde Türkiye’nin resmî tatilleri de görünür.\nEN: Add another step for the same process, mark a rejection and reuse your labels on other orders. All date pickers also show Turkish public holidays.",
   "minimumUpdaterVersion": "1.0.0",
   "signature": {
     "alg": "ed25519",
     "keyId": "c4b9c0d6f8a4be0d",
-    "value": "ixcprW6mDdxTuXarkGXjAvmxmsxfCyFUhMe9H3dmH50MwkbT6zOfd92rWQEX2exQajL++uuTV7rY79EfKd3TCg=="
+    "value": "QKJP1XSjjMoIPlC2+/aLiZjvZxeT0Q1JEgkkk97z69bpoVg7mR4NTNxJzCPvzEvIeJ4PH4Vn9JdiBEKlrem7Bg=="
   }
 }
